@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+x:Class="ContactListApp.Views.ContactDetailsPage"
+Title="Contact Details">
+
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20"
+                     Spacing="15">
+
+
+            <Entry
+Text="{Binding SelectedContact.Name}"
+Placeholder="Name"/>
+
+
+            <Entry
+Text="{Binding SelectedContact.Email}"
+Placeholder="Email"/>
+
+
+            <Entry
+Text="{Binding SelectedContact.PhoneNumber}"
+Placeholder="Phone Number"/>
+
+
+            <Entry
+Text="{Binding SelectedContact.Description}"
+Placeholder="Description"/>
+
+
+
+            <Button
+Text="Save Changes"
+Command="{Binding UpdateContactCommand}"/>
+
+
+
+            <Button
+Text="Back"
+Clicked="Back_Clicked"/>
+
+
+        </VerticalStackLayout>
+
+
+    </ScrollView>
+
+
+</ContentPage>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="ContactListApp.Views.ContactsPage"
+    Title="Contacts">
+
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+
+        <Button
+            Text="Add New Contact"
+            Clicked="AddContact_Clicked"/>
+
+
+        <CollectionView
+    x:Name="ContactsCollection"
+    ItemsSource="{Binding Contacts}"
+    SelectionMode="Single"
+    SelectionChanged="Contacts_SelectionChanged">
+   
+
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate>
+
+                    <Frame Padding="15"
+                           Margin="5">
+
+
+                        <VerticalStackLayout>
+
+                            <Label
+                                Text="{Binding Name}"
+                                FontSize="18"
+                                FontAttributes="Bold"/>
+
+
+                            <Label
+                                Text="{Binding Email}"
+                                FontSize="14"/>
+
+                        </VerticalStackLayout>
+
+
+                    </Frame>
+
+                </DataTemplate>
+
+
+            </CollectionView.ItemTemplate>
+
+
+        </CollectionView>
+
+
+    </VerticalStackLayout>
+
+
+</ContentPage>
