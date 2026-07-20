@@ -20,39 +20,36 @@
     ItemsSource="{Binding Contacts}"
     SelectionMode="Single"
     SelectionChanged="Contacts_SelectionChanged">
-   
-
 
             <CollectionView.ItemTemplate>
 
                 <DataTemplate>
 
-                    <Frame Padding="15"
-                           Margin="5">
-
+                    <Border
+                Padding="15"
+                Margin="5"
+                HeightRequest="80"
+                Stroke="Gray"
+                StrokeThickness="1">
 
                         <VerticalStackLayout>
 
                             <Label
-                                Text="{Binding Name}"
-                                FontSize="18"
-                                FontAttributes="Bold"/>
-
+                        Text="{Binding Name}"
+                        FontSize="18"
+                        FontAttributes="Bold"/>
 
                             <Label
-                                Text="{Binding Email}"
-                                FontSize="14"/>
+                        Text="{Binding Email}"
+                        FontSize="14"/>
 
                         </VerticalStackLayout>
 
-
-                    </Frame>
+                    </Border>
 
                 </DataTemplate>
 
-
             </CollectionView.ItemTemplate>
-
 
         </CollectionView>
 

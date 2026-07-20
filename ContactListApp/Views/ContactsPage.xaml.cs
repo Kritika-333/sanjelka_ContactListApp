@@ -27,7 +27,7 @@ public partial class ContactsPage : ContentPage
         if (isNavigating)
             return;
 
-        if (e.CurrentSelection == null || e.CurrentSelection.Count == 0)
+        if (e.CurrentSelection.Count == 0)
             return;
 
         var contact = e.CurrentSelection[0] as ContactModel;
